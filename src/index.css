@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Ink — replaces slate as the base UI scale */
+  --color-ink-900: #0B141C;
+  --color-ink-800: #142530;
+  --color-ink-700: #1C3340;
+  --color-ink-600: #26414F;
+  --color-ink-500: #4A6572;
+  --color-ink-400: #8FA6B3;
+  --color-ink-300: #B9C9D1;
+
+  /* Marigold — replaces blue as the primary accent */
+  --color-marigold-900: #4A3311;
+  --color-marigold-600: #D98F1F;
+  --color-marigold-500: #F2A93B;
+  --color-marigold-400: #F7C876;
+  --color-marigold-300: #FBE0A8;
+
+  /* M-Pesa green — replaces generic green for money/success states */
+  --color-mpesa-900: #123321;
+  --color-mpesa-600: #22A85C;
+  --color-mpesa-500: #33C06E;
+  --color-mpesa-400: #4DDB86;
+  --color-mpesa-300: #8CF0B3;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Signature element: a perforated receipt-tear divider */
+.receipt-divider {
+  border: none;
+  height: 1px;
+  background-image: repeating-linear-gradient(to right, var(--color-ink-500) 0, var(--color-ink-500) 6px, transparent 6px, transparent 12px);
+  position: relative;
+}
